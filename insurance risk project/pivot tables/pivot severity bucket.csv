@@ -1,0 +1,5 @@
+Row Labels,Count of total_claim_amount,Average of total_claim_amount2,Sum of anomaly_flag
+High,658,68427.5076,50
+Low,180,5564.388889,0
+Medium,162,41574.38272,0
+Grand Total,1000,52761.94,50
